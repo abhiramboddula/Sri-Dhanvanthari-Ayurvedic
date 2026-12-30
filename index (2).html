@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#234b35">
+<title>Sri Dhanvanthari Ayurvedic Medical Stores & Clinic</title>
+<style>
+:root{--green:#234b35;--green2:#356b49;--leaf:#dce9d8;--cream:#fbf8ef;--gold:#c99b45;--ink:#243229;--muted:#68766b;--white:#fff;--line:#e7e9df;--shadow:0 16px 45px rgba(29,58,39,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(251,248,239,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--green);line-height:1.2}.logo{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-size:23px}.brand small{display:block;font-weight:600;color:var(--muted);font-size:11px;margin-top:4px}.links{display:flex;gap:25px;align-items:center;font-size:14px;font-weight:650}.links a:hover{color:var(--green2)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 19px;border-radius:999px;background:var(--green);color:#fff;font-weight:750;border:1px solid var(--green);transition:.2s}.btn:hover{background:var(--green2);transform:translateY(-1px)}.btn.light{background:#fff;color:var(--green);border-color:#d9e2d6}.btn.gold{background:var(--gold);border-color:var(--gold);color:#17271b}.menu{display:none;background:none;border:0;font-size:25px;color:var(--green)}
+.hero{padding:76px 0 70px;background:radial-gradient(circle at 82% 25%,#e7eedc 0,transparent 29%),linear-gradient(120deg,#fbf8ef,#f0f3e7)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}.eyebrow{color:var(--green2);font-weight:800;letter-spacing:.13em;text-transform:uppercase;font-size:12px}.hero h1{font-family:Georgia,serif;color:var(--green);font-size:clamp(39px,5.2vw,64px);line-height:1.07;letter-spacing:-.035em;margin:17px 0}.telugu{font-size:clamp(19px,2.3vw,26px);font-weight:700;color:#59734f;margin:0 0 18px}.hero p{font-size:17px;color:var(--muted);max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.rating{display:flex;align-items:center;gap:10px;margin-top:25px;color:var(--muted);font-size:14px}.stars{color:#d29a2e;letter-spacing:2px}.visual{min-height:390px;border-radius:32px;background:linear-gradient(145deg,#dce9d8,#a9c5a6);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:var(--shadow)}.sun{position:absolute;width:260px;height:260px;border-radius:50%;background:#f7efd7;top:48px;right:40px;opacity:.9}.leaf{position:absolute;font-size:150px;filter:drop-shadow(0 15px 10px #345a3330)}.leaf.one{transform:rotate(-28deg);left:45px;top:80px}.leaf.two{transform:rotate(28deg) scale(.8);right:30px;bottom:45px}.bowl{position:absolute;bottom:46px;width:190px;height:90px;border-radius:0 0 100px 100px;background:linear-gradient(#b77d43,#754728);border:8px solid #e6c18a;display:grid;place-items:center;color:#fff;font-size:36px}.visual-label{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#35543b;font-weight:800;font-size:12px;letter-spacing:.15em}
+.trust{margin-top:-1px;background:var(--green);color:#fff;padding:20px 0}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:20px}.trust strong{display:block;font-size:20px}.trust span{font-size:12px;color:#d5e4d4}
+section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font:700 clamp(30px,4vw,42px)/1.15 Georgia,serif;color:var(--green);margin:10px 0}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 7px 24px #28452b08}.card .symbol{width:48px;height:48px;border-radius:15px;background:var(--leaf);display:grid;place-items:center;font-size:24px}.card h3{color:var(--green);margin:17px 0 7px}.card p{color:var(--muted);font-size:14px;margin:0}.about{background:#f1f3e9}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-art{min-height:330px;border-radius:26px;background:linear-gradient(145deg,#d9e7d3,#edf0d9);display:grid;place-items:center;font-size:115px}.about h2,.contact h2{font:700 40px/1.15 Georgia,serif;color:var(--green);margin:10px 0 16px}.about p{color:var(--muted)}.check{padding:0;list-style:none;color:#455a48}.check li{margin:10px 0}.check li:before{content:"✓";color:var(--green2);font-weight:900;margin-right:10px}
+.reviews{display:grid;grid-template-columns:.75fr 1.25fr;gap:28px;align-items:stretch}.score{background:var(--green);color:#fff;border-radius:24px;padding:30px;display:flex;flex-direction:column;justify-content:center}.score strong{font:700 64px Georgia,serif}.score .stars{font-size:21px}.score p{color:#dce9d8}.review-list{display:grid;gap:14px}.review{background:#fff;border:1px solid var(--line);border-radius:17px;padding:20px}.review p{margin:0 0 10px;color:#47564a}.review small{color:var(--muted);font-weight:650}
+.contact{background:#f1f3e9}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.details{display:grid;gap:13px}.detail{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;display:flex;gap:13px;align-items:flex-start}.detail b{display:block;color:var(--green);margin-bottom:2px}.detail span{color:var(--muted);font-size:14px}.map{border:0;width:100%;height:100%;min-height:340px;border-radius:22px;background:#e1e8dc}.hours-note{font-size:12px;color:var(--muted);margin-top:12px}
+footer{background:#183a28;color:#e5eee3;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot small{color:#c0d0bf}.foot a{color:#fff;text-decoration:underline}
+@media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero{padding:50px 0}.hero-grid,.about-grid,.reviews,.contact-grid{grid-template-columns:1fr}.visual{min-height:290px}.cards{grid-template-columns:1fr}.trust-grid{grid-template-columns:1fr;gap:12px}.about-art{min-height:230px}.section-head{text-align:left}.about h2,.contact h2{font-size:34px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">🌿</span><span>Sri Dhanvanthari<small>AYURVEDIC MEDICAL STORES & CLINIC</small></span></a>
+<nav class="links" id="navlinks"><a href="#home">Home</a><a href="#services">Our Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:08782240236">☎ Call clinic</a><button class="menu" aria-label="Toggle menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Traditional care • Trusted wellness</div><h1>Nature’s wisdom.<br>Care for life.</h1><div class="telugu">శ్రీ ధన్వంతరి ఆయుర్వేదిక్ మెడికల్ స్టోర్స్ అండ్ క్లినిక్</div><p>Your local destination for Ayurvedic medicines and clinic services in Karimnagar. Visit us at Dhanvanthari Complex, Tilak Road.</p>
+<div class="actions"><a class="btn" href="tel:9849085236">☎ 9849085236</a><a class="btn light" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dhanvanthari+Complex%2C+Tilak+Road%2C+Karimnagar%2C+Telangana+505001">Get directions ↗</a></div>
+<div class="rating"><span class="stars">★★★★★</span><b>4.3/5</b><span>· 41 customer reviews</span></div></div>
+<div class="visual" aria-label="Ayurvedic leaves and herbal bowl illustration"><div class="sun"></div><div class="leaf one">🌿</div><div class="leaf two">🍃</div><div class="bowl">✧</div><div class="visual-label">ROOTED IN AYURVEDA</div></div>
+</div></section>
+<div class="trust"><div class="wrap trust-grid"><div><strong>4.3 ★</strong><span>Google rating</span></div><div><strong>41 Reviews</strong><span>Community feedback</span></div><div><strong>Karimnagar</strong><span>Serving the local community</span></div></div></div>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we offer</div><h2>Wellness, rooted in tradition</h2><p>Visit our store and clinic for Ayurvedic medicine and consultation information.</p></div>
+<div class="cards"><article class="card"><div class="symbol">🌱</div><h3>Ayurvedic Medicines</h3><p>Explore Ayurvedic medicines and products at our medical store. Please call to check availability.</p></article><article class="card"><div class="symbol">🩺</div><h3>Clinic & Consultation</h3><p>Clinic consultation information is available by contacting the store. Call ahead to confirm doctor availability.</p></article><article class="card"><div class="symbol">🛍️</div><h3>Store & Delivery</h3><p>Delivery is listed as available. Contact the store to confirm delivery coverage and arrangements.</p></article></div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div class="about-art">🪴</div><div><div class="eyebrow">About our store</div><h2>Sri Dhanvanthari Ayurvedic Medical Stores & Clinic</h2><p>Located at Dhanvanthari Complex on Tilak Road, near the Head Post Office in Karimnagar, Telangana.</p><p>Our listing features customer feedback mentioning Ayurvedic medicines and consultation with Dr. Srinivasa Chary garu. Please contact the clinic directly for current consultation timings.</p><ul class="check"><li>Ayurvedic medical store</li><li>Clinic consultation information</li><li>Delivery listed as available</li></ul><a class="btn" href="#contact">Visit or contact us</a></div></div></section>
+<section id="reviews"><div class="wrap"><div class="section-head"><div class="eyebrow">Customer feedback</div><h2>What visitors say</h2><p>Selected comments from the reviews you provided.</p></div><div class="reviews"><div class="score"><strong>4.3</strong><div class="stars">★★★★★</div><p>Based on 41 reviews</p></div><div class="review-list"><div class="review"><p>“One of the best Ayurvedic MD doctors. Consultation available here.”</p><small>— Chiranjeevi G · Local Guide</small></div><div class="review"><p>“Best Ayurvedic doctor in town… Sri Srinivasa Chary garu has got a clinic here.”</p><small>— Customer review</small></div><div class="review"><p>“Good experience visiting this store.”</p><small>— Customer review</small></div></div></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Find us</div><h2>We’re here in Karimnagar</h2><p>Call ahead for medicine availability and clinic consultation timings.</p></div><div class="contact-grid"><div class="details">
+<div class="detail"><span>📍</span><div><b>Address</b><span>Dhanvanthari Complex, Tilak Road, Near Head Post Office, Karimnagar, Telangana 505001</span></div></div>
+<div class="detail"><span>☎</span><div><b>Phone</b><span><a href="tel:9849085236">9849085236</a></span></div></div>
+<div class="detail"><span>🕙</span><div><b>Opening information</b><span>Listed as opening at 10:00 AM on Tuesday. Please call to confirm today's hours.</span></div></div>
+<div class="detail"><span>🚚</span><div><b>Delivery</b><span>Delivery is listed as available. Call to confirm details.</span></div></div>
+<div class="actions"><a class="btn" href="tel:9849085236">Call now</a><a class="btn light" target="_blank" rel="noopener" href="https://wa.me/918782240236">WhatsApp ↗</a></div>
+</div><iframe class="map" title="Map showing Sri Dhanvanthari Ayurvedic Medical Stores and Clinic in Karimnagar" loading="lazy" src="https://maps.google.com/maps?q=Dhanvanthari%20Complex%2C%20Tilak%20Road%2C%20Karimnagar%2C%20Telangana%20505001&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe></div>
+<p class="hours-note">Website information is based on the details supplied. Opening hours, doctor availability, delivery and medicine stock may change; please confirm directly with the clinic.</p></div></section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <b>Sri Dhanvanthari Ayurvedic Medical Stores & Clinic</b><br>
+      <small>శ్రీ ధన్వంతరి ఆయుర్వేదిక్ మెడికల్ స్టోర్స్ అండ్ క్లినిక్</small>
+    </div>
+    <div>
+      <small>Designed &amp; Developed by</small><br>
+      <b>VOXX APEX STUDIOS</b><br>
+      <small>Digital Marketing Agency</small>
+    </div>
+    <small>© <span id="year"></span> Sri Dhanvanthari · Karimnagar, Telangana</small>
+  </div>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.querySelectorAll('#navlinks a').forEach(a => a.addEventListener('click', () => document.getElementById('navlinks').classList.remove('open')));
+</script>
+</body></html>
